@@ -1,0 +1,100 @@
+body
+{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+header{
+    background:pink;
+    color: white;
+    padding:15px 30px;
+    display:flex;
+    justify-content: space-between;
+}
+.container
+{
+    display:flex;
+    gap:30px;
+    padding:30px;
+}
+.products
+{
+    display: grid;
+    grid-template-columns:repeat(3 , 1fr);
+    gap:20px;
+    flex:2;
+}
+.product-cart
+{
+    background: lightpink;
+border-radius:10px;
+box-shadow: 0 4px 10px  rgba(0,0,0,0.1);
+padding: 15px;
+text-align:center;
+}
+.product-cart img{
+    width:90%;
+    height:180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom:30px;
+}
+.price
+{
+    font-weight: bold;
+    margin: 10px 0;
+}
+.product-cart button {
+    background: brown;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor:pointer;
+
+}
+.product-cart button:hover{
+    background: lightpink;
+
+}
+.cart{
+    background: white;
+    flex: 1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow:  0 4px 10px rgba(0,0,0,0.1);
+}
+#cartitem{
+    list-style: none;
+    padding:0;
+
+}
+.cart-items{
+    display:flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+
+}
+.qty-btn
+{
+    padding: 3px 8px;
+    margin:  0 3px;
+
+}
+.remove-btn{
+    background: lightcoral;
+    color: white;
+    border: none;
+    padding: 3px 8px;
+    border-radius:4px;
+    cursor: pointer;
+
+}
+.total-box{
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}

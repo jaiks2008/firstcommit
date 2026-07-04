@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KADUGAL ONLINE SHOPPING</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>KADUGAL ONLINE SHOPPING</h1>
+    <span>Cart</span>
+</header>
+
+<div class="container">
+
+    <div class="products">
+
+        <div class="product-cart">
+            <img src="iphone.jpeg" alt="Phone">
+            <h3>iPhone 17</h3>
+            <p class="price">$1500</p>
+            <button onclick="addToCart('iPhone 17',1500)">Add to Cart</button>
+        </div>
+
+        <div class="product-cart">
+            <img src="headphone.jpeg" alt="Headphone">
+            <h3>Headphone</h3>
+            <p class="price">$750</p>
+            <button onclick="addToCart('Headphone',750)">Add to Cart</button>
+        </div>
+
+        <div class="product-cart">
+            <img src="backcase.jpeg" alt="Back Case">
+            <h3>Back Case</h3>
+            <p class="price">$50</p>
+            <button onclick="addToCart('Back Case',50)">Add to Cart</button>
+        </div>
+
+        <div class="product-cart">
+            <img src="charger.jpeg" alt="Charger">
+            <h3>Charger</h3>
+            <p class="price">$100</p>
+            <button onclick="addToCart('Charger',100)">Add to Cart</button>
+        </div>
+
+        <div class="product-cart">
+            <img src="earpods.jpeg" alt="Earpods">
+            <h3>Earpods</h3>
+            <p class="price">$250</p>
+            <button onclick="addToCart('Earpods',250)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <div class="cart">
+        <h2>Your Cart</h2>
+
+        <ul id="cartitems"></ul>
+
+        <div class="total-box">
+            Total: $<span id="total">0</span>
+        </div>
+    </div>
+
+</div>
+
+<script src="jai.js"></script>
+
+</body>
+</html>
